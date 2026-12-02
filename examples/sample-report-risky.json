@@ -1,0 +1,49 @@
+{
+  "amount_usd": 50.0,
+  "as_of": "2026-12-02",
+  "bridge": "SwiftBridge",
+  "bridge_fee_usd": 1.5,
+  "bridge_type": "third-party",
+  "dest_gas_usd": 0.25,
+  "eta_minutes": 25,
+  "flags": [
+    {
+      "id": "cost_over_5pct",
+      "reason": "Total cost eats over 5% of the amount",
+      "weight": 20
+    },
+    {
+      "id": "slippage_over_0.5pct",
+      "reason": "Slippage over 0.5%",
+      "weight": 5
+    },
+    {
+      "id": "third_party_bridge",
+      "reason": "Third-party bridge, not the token or chain's official route \u2014 extra trust needed",
+      "weight": 10
+    },
+    {
+      "id": "received_under_95pct",
+      "reason": "Minimum received is under 95% of the amount sent",
+      "weight": 10
+    }
+  ],
+  "from_chain": "BSC",
+  "green_flags": [],
+  "hard_blockers": [],
+  "min_received_usd": 46.5,
+  "received_pct": 93.0,
+  "risk_score": 45,
+  "skill": "bridge-route-checker",
+  "slippage_pct": 0.6,
+  "source_gas_usd": 0.6,
+  "to_chain": "Base",
+  "token": "USDC",
+  "total_cost_pct": 5.3,
+  "total_cost_usd": 2.65,
+  "unknown_costs": [],
+  "urgency": "normal",
+  "verdict": "WAIT / COMPARE ROUTES",
+  "verdict_meaning": "Real cost or route risk \u2014 compare another bridge or wait for a cheaper window",
+  "version": "1.0.0"
+}

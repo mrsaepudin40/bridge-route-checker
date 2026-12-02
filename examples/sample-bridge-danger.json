@@ -1,0 +1,1 @@
+{"amount_below_minimum":true,"amount_usd":10,"as_of":"2026-12-02","bridge":"MysteryBridge","bridge_fee_usd":1.0,"bridge_paused":false,"bridge_type":"unknown","dest_address_matches":false,"dest_gas_usd":0.8,"eta_minutes":180,"from_chain":"Ethereum","min_received_usd":5.0,"slippage_pct":2,"source_gas_usd":2.5,"to_chain":"Solana","token":"USDC","urgency":"urgent"}

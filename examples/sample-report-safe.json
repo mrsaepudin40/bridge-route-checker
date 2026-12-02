@@ -1,0 +1,49 @@
+{
+  "amount_usd": 100.0,
+  "as_of": "2026-12-02",
+  "bridge": "CCTP",
+  "bridge_fee_usd": 0.0,
+  "bridge_type": "official",
+  "dest_gas_usd": 0.05,
+  "eta_minutes": 15,
+  "flags": [],
+  "from_chain": "Sepolia",
+  "green_flags": [
+    {
+      "id": "cheap_route",
+      "reason": "Total cost is 1% or less of the amount \u2014 a cheap route"
+    },
+    {
+      "id": "official_bridge",
+      "reason": "Official bridge route for this token or chain"
+    },
+    {
+      "id": "fast_eta",
+      "reason": "Estimated arrival 15 minutes or less"
+    },
+    {
+      "id": "no_slippage",
+      "reason": "Zero slippage quoted"
+    },
+    {
+      "id": "received_near_full",
+      "reason": "Minimum received is 99% or more of the amount sent"
+    }
+  ],
+  "hard_blockers": [],
+  "min_received_usd": 99.6,
+  "received_pct": 99.6,
+  "risk_score": 0,
+  "skill": "bridge-route-checker",
+  "slippage_pct": 0.0,
+  "source_gas_usd": 0.3,
+  "to_chain": "Hadrian",
+  "token": "USDC",
+  "total_cost_pct": 0.35,
+  "total_cost_usd": 0.35,
+  "unknown_costs": [],
+  "urgency": "normal",
+  "verdict": "BRIDGE NOW",
+  "verdict_meaning": "Route looks fair \u2014 total cost is low and nothing is flagged",
+  "version": "1.0.0"
+}

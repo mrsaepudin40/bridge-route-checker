@@ -1,0 +1,1 @@
+{"amount_below_minimum":false,"amount_usd":100,"as_of":"2026-12-02","bridge":"CCTP","bridge_fee_usd":0,"bridge_paused":false,"bridge_type":"official","dest_address_matches":true,"dest_gas_usd":0.05,"eta_minutes":15,"from_chain":"Sepolia","min_received_usd":99.6,"slippage_pct":0,"source_gas_usd":0.3,"to_chain":"Hadrian","token":"USDC","urgency":"normal"}

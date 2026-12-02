@@ -1,0 +1,1 @@
+{"amount_below_minimum":false,"amount_usd":50,"as_of":"2026-12-02","bridge":"SwiftBridge","bridge_fee_usd":1.5,"bridge_paused":false,"bridge_type":"third-party","dest_address_matches":true,"dest_gas_usd":0.25,"eta_minutes":25,"from_chain":"BSC","min_received_usd":46.5,"slippage_pct":0.6,"source_gas_usd":0.6,"to_chain":"Base","token":"USDC","urgency":"normal"}

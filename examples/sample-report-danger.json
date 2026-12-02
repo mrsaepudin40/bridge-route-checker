@@ -1,0 +1,72 @@
+{
+  "amount_usd": 10.0,
+  "as_of": "2026-12-02",
+  "bridge": "MysteryBridge",
+  "bridge_fee_usd": 1.0,
+  "bridge_type": "unknown",
+  "dest_gas_usd": 0.8,
+  "eta_minutes": 180,
+  "flags": [
+    {
+      "id": "cost_over_10pct",
+      "reason": "Total cost eats over 10% of the amount \u2014 the bridge is too expensive for this size",
+      "weight": 30
+    },
+    {
+      "id": "slippage_over_1pct",
+      "reason": "Slippage over 1% \u2014 the received amount can move against you",
+      "weight": 10
+    },
+    {
+      "id": "unknown_bridge",
+      "reason": "Bridge type is unknown \u2014 the route is not a known official or third-party bridge",
+      "weight": 15
+    },
+    {
+      "id": "eta_over_120min",
+      "reason": "Estimated arrival over 2 hours \u2014 funds are out of reach for a long time",
+      "weight": 10
+    },
+    {
+      "id": "eta_urgent_over_30min",
+      "reason": "Urgent transfer but the route takes over 30 minutes",
+      "weight": 15
+    },
+    {
+      "id": "received_under_90pct",
+      "reason": "Minimum received is under 90% of the amount sent",
+      "weight": 20
+    }
+  ],
+  "from_chain": "Ethereum",
+  "green_flags": [],
+  "hard_blockers": [
+    {
+      "id": "dest_address_mismatch",
+      "reason": "Destination address does not match the intended wallet \u2014 funds would land in the wrong wallet"
+    },
+    {
+      "id": "amount_below_minimum",
+      "reason": "Amount is below the bridge minimum \u2014 funds can be lost or stuck"
+    },
+    {
+      "id": "cost_eats_amount",
+      "reason": "Total cost eats over 20% of the amount \u2014 bridging destroys the value being moved"
+    }
+  ],
+  "min_received_usd": 5.0,
+  "received_pct": 50.0,
+  "risk_score": 100,
+  "skill": "bridge-route-checker",
+  "slippage_pct": 2.0,
+  "source_gas_usd": 2.5,
+  "to_chain": "Solana",
+  "token": "USDC",
+  "total_cost_pct": 45.0,
+  "total_cost_usd": 4.5,
+  "unknown_costs": [],
+  "urgency": "urgent",
+  "verdict": "DO NOT BRIDGE",
+  "verdict_meaning": "Hard blocker \u2014 the route is unsafe or the funds would not arrive as expected",
+  "version": "1.0.0"
+}
