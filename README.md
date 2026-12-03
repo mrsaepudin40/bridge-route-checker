@@ -1,5 +1,9 @@
 # Bridge Route Checker
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Python 3](https://img.shields.io/badge/python-3-blue)](scripts/check.py)
+[![API key: not required](https://img.shields.io/badge/API%20key-not%20required-brightgreen)](reference/bridge-rules.md)
+
 Check a cross-chain bridge quote before sending — total cost
 (bridge fee, gas on both sides, slippage), minimum received,
 ETA against urgency, route type, and destination match —
